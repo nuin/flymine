@@ -31,6 +31,15 @@
       <property name="processors"
                 value="org.intermine.bio.dataconversion.FlyBaseProcessor"/>
     </source>
+    <!-- STOCK gap 4: human (9606) genes that FlyBase references by FBgn,
+         e.g. Hsap\ARRB2 = FBgn0275435. Loads 26,412 human genes from chado. -->
+    <source name="chado-db-flybase-human" type="chado-db">
+      <property name="source.db.name" value="flybase"/>
+      <property name="organisms" value="9606"/>
+      <property name="dataSourceName" value="FlyBase"/>
+      <property name="processors"
+                value="org.intermine.bio.dataconversion.FlyBaseProcessor"/>
+    </source>
     <!-- disabled 2026-06-01: non-FB cross-organism (FlyBase-only build)
     <source name="wormbase-identifiers" type="wormbase-identifiers">
       <property name="src.data.dir" location="/micklem/data/worm-identifiers/current"/>
